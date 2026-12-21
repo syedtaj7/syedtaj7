@@ -26,7 +26,7 @@
 <a href="https://x.com/syedtaj9849">
 <img src="https://img.shields.io/badge/X-FF00C8?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
-<a href="https://instagram.com/syedtaj_4r">
+<a href="https://instagram.com/_tajspov">
 <img src="https://img.shields.io/badge/Instagram-FF006E?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
